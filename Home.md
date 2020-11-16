@@ -4,3 +4,5 @@ A major part is "cleaning" the NCBI databases and records. I seem to find new su
 In this example I am creating a database of all plasmids and Archaeal genomes
 ## Creating database
 ### Plasmids
+All plasmid sequences can be downloaded from the ftp server like this
+`wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/plasmid/plasmid.*.genomic.gbff.gz`
