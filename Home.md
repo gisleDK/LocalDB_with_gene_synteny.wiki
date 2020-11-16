@@ -6,6 +6,6 @@ In this example I am creating a database of all plasmids and Archaeal genomes
 ### Plasmids
 All plasmid sequences can be downloaded from the ftp server and unpacked like this <br>
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/plasmid/plasmid.*.genomic.gbff.gz` <br>
-`gunzip *.gbff.gz`
+`gunzip *.gbff.gz` <br>
 Now, we can start identifying "weird entries". The easiest is finding nonsensical genes such as 0 length etc.
 
